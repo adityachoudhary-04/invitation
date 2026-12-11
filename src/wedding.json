@@ -1,0 +1,33 @@
+{
+  "bride": {
+    "first": {"en":"Vandana","hi":"वंदना"},
+    "full": {"en":"Vandana Choudhary","hi":"वंदना चौधरी"},
+    "parents": {"en":"Shri Jagdish Choudhary and Smt. Kamlesh Choudhary","hi":"श्री जगदीश चौधरी एवं श्रीमती कमलेश चौधरी"},
+    "portrait": {"src":"art/bride.webp","avif":"art/bride.avif"}
+  },
+  "groom": {
+    "first": {"en":"Nitin","hi":"नितिन"},
+    "full": {"en":"Nitin Mathur","hi":"नितिन माथुर"},
+    "parents": {"en":"Shri Manmohan Mathur","hi":"श्री मनमोहन माथुर"},
+    "portrait": {"src":"art/groom.webp","avif":"art/groom.avif"}
+  },
+  "families": {"en":"Choudhary & Mathur Families","hi":"चौधरी एवं माथुर परिवार"},
+  "initials": ["N","V"],
+  "date": "2027-02-20",
+  "time": null,
+  "endTime": null,
+  "timezone": "Asia/Kolkata",
+  "venue": {
+    "name":{"en":"Siya Marriage Garden","hi":"सिया मैरिज गार्डन"},
+    "city":{"en":"Shivpuri","hi":"शिवपुरी"},
+    "state":{"en":"Madhya Pradesh","hi":"मध्य प्रदेश"},
+    "country":{"en":"India","hi":"भारत"},
+    "directions":"https://maps.app.goo.gl/S66tg1LWahcgZqPo6"
+  },
+  "music":{"enabled":true,"file":null,"volume":0.35},
+  "ceremonies": [],
+  "gallery": [],
+  "rsvpUrl": null,
+  "contacts": [],
+  "site":{"publicUrl":"","allowIndexing":false,"socialImage":"art/social-preview.jpg","favicon":"art/nv.svg"}
+}
